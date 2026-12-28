@@ -1,0 +1,122 @@
+[
+  {
+    "id": "honda-crv-Prestige-2018",
+    "nama": "Honda CR-V",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/crv.2018.jpg.jpeg",
+    "deskripsi": "SUV keluarga dengan kabin lega dan nyaman. Kondisi terawat, siap menemani perjalanan harian maupun jarak jauh."
+  },
+  {
+    "id": "mitsubishi-pajero-2021",
+    "nama": "Mitsubishi Pajero Sport",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/pajero.jpg.jpeg",
+    "deskripsi": "Pajero Sport dengan tampilan tangguh, interior lapang, dan kenyamanan premium untuk seluruh keluarga."
+  },
+  {
+    "id": "Toyota-Innova-Venturer-2022",
+    "nama": "Toyota Innova Venturer",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/venturer.jpg.jpeg",
+    "deskripsi": "MPV stylish dengan kabin luas, fitur modern, dan kenyamanan untuk perjalanan keluarga maupun bisnis."
+  },
+  {
+    "id": "mitsubishi-xpander-2024",
+    "nama": "Mitsubishi Xpander",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/xpander.2024.jpg.jpeg",
+    "deskripsi": "MPV praktis dengan desain modern, ruang kabin fleksibel, dan efisiensi yang pas untuk keluarga aktif."
+  },
+  {
+    "id": "Toyota-Zenix-Hybrid-2023",
+    "nama": "Toyota Zenix Hybrid Modellista",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/zenix.Q.jpg.jpeg",
+    "deskripsi": "SUV hybrid dengan performa efisien, kabin nyaman, dan fitur canggih untuk pengalaman berkendara modern."
+  },
+  {
+    "id": "toyota-86-2018",
+    "nama": "Toyota 86",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/86.jpg.jpeg",
+    "deskripsi": "Pilihan andal untuk mobilitas sehari-hari. Kabin nyaman, mudah dirawat, dan siap digunakan."
+  },
+  {
+    "id": "toyota-fortuner-2026",
+    "nama": "Toyota Fortuner",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/fortuner-2.8.jpg.jpeg",
+    "deskripsi": "SUV berkarakter dengan performa tangguh, posisi berkendara tinggi, dan kenyamanan untuk setiap perjalanan."
+  },
+  {
+    "id": "toyota-harrier-2010",
+    "nama": "Toyota Harrier",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/harrier.jpeg",
+    "deskripsi": "SUV elegan dengan desain stylish, kabin nyaman, dan performa handal untuk perjalanan harian maupun jarak jauh."
+  },
+  {
+    "id": "mitsubishi-grandis-2003",
+    "nama": "Mitsubishi Grandis",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/grandis.jpeg",
+    "deskripsi": "MPV klasik dengan kabin luas, kenyamanan untuk keluarga, dan performa handal untuk perjalanan sehari-hari."
+  },
+  {
+    "id": "mitsubishi-destinator-2026",
+    "nama": "Mitsubishi Destinator Ultimate",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/destinator.webp",
+    "deskripsi": "SUV premium dengan desain futuristik, performa bertenaga, dan fitur canggih untuk pengalaman berkendara yang luar biasa."
+  },
+  {
+    "id": "bmw-320i-2024",
+    "nama": "BMW 320i M Sport",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/bmw-320i.jpg.jpeg",
+    "deskripsi": "Sedan premium dengan karakter berkendara yang dinamis, desain elegan, dan fitur kenyamanan modern."
+  },
+  {
+    "id": "Bmw X5 2022",
+    "nama": "BMW X5 xDrive40i M Sport",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/X5-G05.webp",
+    "deskripsi": "SUV premium dengan performa bertenaga, kabin mewah, dan teknologi canggih untuk pengalaman berkendara yang superior."
+  },
+  {
+    "id": "honda-freed",
+    "nama": "Honda Freed",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/Honda-Freed.webp",
+    "deskripsi": "MPV kompak dengan kabin fleksibel dan pintu geser praktis, cocok untuk mobilitas keluarga sehari-hari."
+  },
+  {
+    "id": "honda-mobilio",
+    "nama": "Honda Mobilio RS",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/Honda-Mobilio.webp",
+    "deskripsi": "MPV tujuh penumpang dengan desain sporty, ruang kabin lega, dan kenyamanan untuk perjalanan keluarga."
+  },
+  {
+    "id": "bmw-e46-touring",
+    "nama": "BMW E46 Touring",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/bmw-E46%20Touring.jpg.jpeg",
+    "deskripsi": "Wagon premium klasik dengan karakter berkendara khas BMW dan ruang bagasi luas untuk penggunaan harian."
+  },
+  {
+    "id": "bmw-m5-e34",
+    "nama": "BMW M5 E34",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/bmw-M5-E34.jpeg",
+    "deskripsi": "Sedan sport klasik dengan desain ikonik, karakter performa kuat, dan daya tarik koleksi yang istimewa."
+  },
+  {
+    "id": "honda-civic-fd",
+    "nama": "Honda Civic FD",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/civic-fd.jpeg",
+    "deskripsi": "Sedan dengan desain sporty dan kabin nyaman, pilihan menarik untuk penggunaan harian maupun perjalanan luar kota."
+  },
+  {
+    "id": "honda-civic-turbo-2018",
+    "nama": "Honda Civic Turbo",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/civic-turbo-ES%202018.jpg.jpeg",
+    "deskripsi": "Sedan turbo dengan desain modern, performa responsif, dan fitur kenyamanan untuk pengalaman berkendara yang dinamis."
+  },
+  {
+    "id": "honda-estilo",
+    "nama": "Honda Civic Estilo",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/honda-estilo.jpg.jpeg",
+    "deskripsi": "Hatchback legendaris dengan bentuk kompak dan gaya klasik, cocok untuk penggemar mobil lawas yang unik."
+  },
+  {
+    "id": "honda-jazz-gk5",
+    "nama": "Honda Jazz GK5",
+    "imageUrl": "https://raw.githubusercontent.com/Rakhaarrch/Showroom-api/main/jazz-gk5.jpg.jpeg",
+    "deskripsi": "Hatchback praktis dengan kabin fleksibel, desain sporty, dan ukuran kompak yang nyaman untuk aktivitas perkotaan."
+  }
+]
